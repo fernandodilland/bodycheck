@@ -1,0 +1,12 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc e857090ae93252ada90b1cb213f8e452808e2a4b5c5b43a84965e9d9a2d43268 # shrinks to ops = []
+cc 8747841a8b58b6da26f301ebdd06959feaedfbad680bf244e64c5b1fd6b4de90 # shrinks to table = Table { ops: [Data(0), Data(1)], at: 0, hints: [Right, Right, Right], ends: [None, None, None] }
+cc 5570bf693d02f0d735d66a8f34124c3231e4cbfe2b8ac10aa656c58f4128bc81 # shrinks to table = Table { ops: [Data(0)], at: 0, hints: [Right, Right], ends: [Some(true), None] }
+cc 66fe1dedc57cb1ead1abf293cba8f8661beba50dfe76791d02d30e7b26cd9152 # shrinks to ops = [Pause]
+cc a8e403a95a4013800abf9af5fb0a9c0c4e3f2c40b4c49c7ce28c27ef058891ed # shrinks to table = Table { ops: [Trailers, Data(0)], at: 0, hints: [Right, Right, Right], ends: [None, None, None] }
+cc 554b2dee74a853aaebdc47186d8874fa8c77322a10f939e243a15453d67ed1b5 # shrinks to table = Table { ops: [Trailers, Data(0)], at: 0, hints: [Right, Right, Right], ends: [None, None, Some(false)] }

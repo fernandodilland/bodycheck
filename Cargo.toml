@@ -1,0 +1,40 @@
+[package]
+name = "bodycheck"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Check that an http-body Body keeps its contract (size_hint, is_end_stream, trailers, wakeups) and say what it costs in hyper"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/bodycheck"
+documentation = "https://docs.rs/bodycheck"
+readme = "README.md"
+keywords = ["http-body", "hyper", "testing", "http", "body"]
+categories = ["development-tools::testing", "web-programming::http-server"]
+exclude = [".github/", "docs/"]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[dependencies]
+bytes = "1"
+http = "1"
+http-body = "1"
+
+[dev-dependencies]
+futures-util = { version = "0.3", default-features = false }
+http-body-util = { version = "0.1", features = ["channel"] }
+hyper = { version = "1", features = ["client", "http1", "http2", "server"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+proptest = "1"
+tokio = { version = "1", features = ["io-util", "macros", "rt", "rt-multi-thread", "sync", "time"] }
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.7", features = ["compression-gzip", "trace"] }
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

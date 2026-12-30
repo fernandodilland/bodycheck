@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: bodycheck
+abstract: "Check that an http-body Body keeps its contract (size_hint, is_end_stream, trailers, wakeups) and say what it costs in hyper"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/bodycheck
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"
